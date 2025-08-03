@@ -58,9 +58,6 @@ public class Main {
         f12(pets);
 //        f12(cats); // ошибка
 
-        f13(cats);
-        f13(pets);
-//        f13(animals); // ошибка
 
     }
 
@@ -113,6 +110,7 @@ public class Main {
     static void f11(List<? extends Pet> animals) {
 //        animals.add(new Dog());  // ошибка
 //            animals.add(new Animal()); // ошибка
+//        animals.add(new Rabbit()); // ошибка
         System.out.println("f11--------- " + animals);
     }
 
@@ -124,12 +122,8 @@ public class Main {
         System.out.println("f12--------- " + animals);
     }
 
-    static void f13(List<? extends Pet> animals) {
-//        animals.add(new Dog());  // ошибка
-//        animals.add(new Rabbit()); // ошибка
-//        animals.add(new Animal()); // ошибка
-        System.out.println("f12--------- " + animals);
-    }
+
+
 }
 
 
