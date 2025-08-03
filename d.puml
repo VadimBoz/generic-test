@@ -1,0 +1,10 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+class Animal
+class Pet extends Animal
+class Dog extends Pet
+class Cat extends Pet
+class Rabbit extends Animal
+
+@enduml
